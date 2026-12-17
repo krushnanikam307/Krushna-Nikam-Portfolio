@@ -2116,3 +2116,11 @@ body.light-mode .theme-toggle {
     transform: rotate(25deg) scale(1.1);
     background: rgba(55, 150, 255, 0.2);
 }
+@media (max-width: 768px) {
+    .project-links {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        position: relative;
+    }
+}
